@@ -1,0 +1,4 @@
+L'exception est lancée dans le constructeur de A avec A(1),
+ attrapée et traitée dans la fonction f(), qui affiche "dans f : 999". 
+Puis le programme retourne dans main() et affiche "suite main". 
+Le catch de main() n'est pas utilisé car l'exception a déjà été gérée dans f().

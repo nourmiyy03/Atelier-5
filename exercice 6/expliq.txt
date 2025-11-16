@@ -1,0 +1,14 @@
+
+a. Comportement avec les instructions point<char> p(60, 65) ; p.affiche() ;
+
+Avec ces instructions, le programme affichera : "Coordonnees : < A".
+
+Cette sortie s'explique par le fait que lorsque nous utilisons point<char>, 
+le type template T devient char. Les valeurs numériques 60 et 65 passées au constructeur
+sont donc converties en caractères selon la table ASCII. La valeur 60 correspond au 
+caractère '<' et la valeur 65 correspond au caractère 'A'. La méthode affiche() utilise l'opérateur
+<< sur des char, ce qui affiche les caractères plutôt que les valeurs numériques initiales.
+
+
+
+b. Modification nécessaire pour afficher "Coordonnees : 60 65"
